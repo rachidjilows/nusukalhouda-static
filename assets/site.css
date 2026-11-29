@@ -910,3 +910,42 @@ a.language-option:hover { background: #e4eae2; text-decoration: underline; }
   background: var(--ink);
   color: white;
 }
+
+/* Floating navigation */
+html { scroll-padding-top: 8rem; }
+body > header { position: sticky; inset-block-start: 0; z-index: 4; background: transparent; border: 0; padding-block: .85rem; pointer-events: none; }
+header .bar {
+  pointer-events: auto; position: relative; min-height: 0;
+  padding: .36rem 1rem; border-radius: 4rem;
+  background: rgb(251 250 243 / 89%); color: #123c30;
+  border: 1px solid rgb(164 170 146 / 65%);
+  box-shadow: 0 7px 25px rgb(10 34 27 / 16%), inset 0 1px 0 rgb(255 255 255 / 90%);
+  -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+}
+.bar .identity img { width: clamp(82px, 8vw, 108px); max-height: 72px; mix-blend-mode: multiply; }
+.bar nav { gap: .2rem; }
+.bar nav a { padding: .48rem .8rem; border-radius: 3rem; }
+.bar nav a:hover,.bar nav a[aria-current="page"] { background: #dfe8dc; }
+.menu-trigger { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; font-weight: 700; }
+.menu-trigger[hidden],#primary-navigation[hidden] { display: none; }
+@media(max-width:820px) {
+  header .bar { padding: .3rem .65rem; gap: .3rem; }
+  .bar .identity img { width: 73px; height: 52px; }
+  .bar .language-option { min-height: 38px; padding-inline: .45rem; }
+  .bar:has(.menu-trigger:not([hidden])) nav { position: absolute; inset-inline: 0; inset-block-start: calc(100% + .45rem); background: #fbfaf4; padding: .6rem; border-radius: 1.3rem; box-shadow: 0 12px 32px #0b291e26; border: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: .12rem; }
+  .bar nav a { padding-block: .65rem; }
+}
+@media(max-width:380px) {
+  .bar .identity img { width: 50px; }
+  .bar .language-option { gap: .2rem; padding-inline: .3rem; }
+}
+@media(max-width:820px) {
+  header .bar:has(.menu-trigger:not([hidden])) { display:grid; grid-template-columns:auto 1fr auto; align-items:center; }
+  .bar .menu-trigger { justify-self:center; font-size:.9rem; }
+  .bar .language-switch { justify-self:end; }
+}
+@media(max-width:440px) {
+  .bar .identity img { width:54px; }
+  .bar .language-option { font-size:.79rem; padding-inline:.35rem; }
+  .bar .language-option img { width:16px; height:11px; }
+}

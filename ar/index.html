@@ -40,15 +40,17 @@
       }
     </script>
     <link rel="stylesheet" href="../assets/site.css" />
+    <link rel="stylesheet" href="../assets/home.css">
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip" href="#main"> انتقل إلى المحتوى </a>
     <header>
       <div class="wrap bar">
         <a href="index.html" class="identity">
           <img src="../media/brand.webp" width="60" height="50" alt="نُسك الهُدى" />
         </a>
-        <nav aria-label="التنقل الرئيسي">
+        <button class="menu-trigger" type="button" hidden aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> القائمة</button>
+        <nav id="primary-navigation" aria-label="التنقل الرئيسي">
           <a href="index.html" aria-current="page">الرئيسية</a>
           <a href="offers/index.html"> برامج العمرة </a
           ><a href="guides/index.html"> أدلة السفر </a
@@ -87,37 +89,42 @@
         </div>
       </section>
       <div class="wrap section">
-        <p class="kicker">البرنامج المختار</p>
-        <article class="card" data-offer data-type="عمرة" data-days="30">
-          <img
-            src="../media/pilgrimage.webp"
-            alt=""
-            loading="lazy"
-            width="420"
-            height="260"
-          />
-          <div class="pad">
-            <span class="kicker"> عمرة · 30 يومًا </span>
-            <h2>
-              <a href="offers/omra-chaabane-ramadan-1448/index.html"
-                >عمرة شعبان – رمضان</a
-              >
-            </h2>
-            <p>
-              ثلاث صيغ إقامة بمكة والمدينة خلال شعبان ورمضان ١٤٤٨. فنادق أخرى
-              تحت الطلب.
-            </p>
-            <div class="actions">
-              <strong class="price"> ابتداءً من 16.500 درهم </strong>
-              <a
-                class="textlink"
-                href="offers/omra-chaabane-ramadan-1448/index.html"
-              >
-                اكتشف البرنامج
-              </a>
-            </div>
-          </div>
-        </article>
+        <section class="home-programs" aria-labelledby="program-title">
+          <div class="collection-title"><h2 id="program-title">برامج العمرة</h2><a class="textlink" href="offers/index.html">تصفّح حسب الشهر</a></div>
+          <div class="trip-grid"><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/rajab.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">رحلة مباشرة</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-rajab-1448/index.html">عمرة رجب</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>26 دجنبر 2026 – 9 يناير 2027</strong><p>14 يومًا · الوصول إلى المدينة المنورة</p></div></div>
+                <div class="trip-rate"><span>ابتداءً من</span> <strong>12 500 درهم</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/chaabane.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">رحلة مباشرة</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-chaabane-1448/index.html">عمرة شعبان</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>9 – 23 يناير 2027</strong><p>15 يومًا بين مكة والمدينة</p></div></div>
+                <div class="trip-rate"><span>ابتداءً من</span> <strong>14 500 درهم</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/chaabane-ramadan.webp" alt="" width="620" height="412" loading="lazy"></div>
+              <div class="trip-copy"><h3><a href="offers/omra-chaabane-ramadan-1448/index.html">عمرة شعبان ورمضان</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>18 يناير – 17 فبراير 2027</strong><p>30 يومًا · ثلاث صيغ للإقامة</p></div></div>
+                <div class="trip-rate"><span>ابتداءً من</span> <strong>16 500 درهم</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/ramadan-direct.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">رحلة مباشرة</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-ramadan-direct-1448/index.html">عمرة رمضان</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>حتى 20 رمضان 1448</strong><p>12 أو 15 أو 20 يومًا · موعد المغادرة حسب المدة</p></div></div>
+                <div class="trip-rate"><span>ابتداءً من</span> <strong>17 000 درهم</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/ramadan-escale.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">رحلة غير مباشرة</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-ramadan-escale-1448/index.html">عمرة رمضان المطوّلة</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>رمضان 1448 · المواعيد بالتأكيد مع الوكالة</strong><p>50 أو 52 أو 54 يومًا</p></div></div>
+                <div class="trip-rate"><span>ابتداءً من</span> <strong>20 900 درهم</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/chawwal.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">رحلة مباشرة</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-chawwal-1448/index.html">عمرة شوال</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>21 مارس – 6 أبريل</strong><p>16 يومًا · السنة تُؤكَّد مع الوكالة</p></div></div>
+                <div class="trip-rate"><span>ابتداءً من</span> <strong>13 500 درهم</strong></div>
+              </div></article></div></section>
+        <section class="home-inclusions" aria-labelledby="inclusions-title">
+          <h2 id="inclusions-title">ما يشمله سعر العمرة</h2>
+          <div class="inclusions-grid"><article class="inclusion"><img src="../media/home/flight.webp" alt="" width="620" height="412" loading="lazy"><div><h3>تذاكر الطيران</h3><p>يشمل العرض تذكرتَي الذهاب والعودة. تجد نوع الرحلة، مباشرة أو مع توقف، في تفاصيل البرنامج عند تحديده.</p></div></article><article class="inclusion"><img src="../media/home/hotel.webp" alt="" width="620" height="412" loading="lazy"><div><h3>الإقامة بمكة والمدينة</h3><p>تشمل الإقامة الفنادق المبيّنة في البرنامج. اختر الفندق وعدد الأشخاص في الغرفة من جدول الأسعار.</p></div></article><article class="inclusion"><img src="../media/home/visa.webp" alt="جواز سفر مغربي" width="620" height="412" loading="lazy"><div><h3>رسوم تأشيرة العمرة</h3><p>رسوم تأشيرة العمرة مشمولة في سعر البرنامج.</p></div></article><article class="inclusion"><img src="../media/home/guidance.webp" alt="" width="620" height="412" loading="lazy"><div><h3>التأطير الديني</h3><p>يشمل البرنامج التأطير الديني خلال رحلة العمرة.</p></div></article><article class="inclusion"><img src="../media/home/transfer.webp" alt="" width="620" height="412" loading="lazy"><div><h3>التنقلات داخل السعودية</h3><p>يشمل السعر التنقلات المقررة داخل المملكة العربية السعودية حسب مسار كل برنامج.</p></div></article><article class="inclusion"><img src="../media/home/visits.webp" alt="" width="620" height="412" loading="lazy"><div><h3>الزيارات</h3><p>تشمل عروض العمرة زيارات خلال الإقامة. تُحدَّد المزارات والمواعيد مع الوكالة حسب البرنامج المختار.</p></div></article></div></section>
         <div class="split section">
           <div>
             <h2>لماذا نُسك الهُدى؟</h2>
@@ -163,6 +170,7 @@
       </div>
     </aside>
     <script defer src="../js/consent.js"></script>
+  <script defer src="../js/menu.js"></script>
   </body>
 </html>
 <script defer src="../js/filter.js"></script>

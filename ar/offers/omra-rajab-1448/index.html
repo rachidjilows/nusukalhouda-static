@@ -57,7 +57,8 @@
         <a href="../../index.html" class="identity">
           <img src="../../../media/brand.webp" width="60" height="50" alt="نُسك الهُدى" />
         </a>
-        <nav aria-label="التنقل الرئيسي">
+        <button class="menu-trigger" type="button" hidden aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> القائمة</button>
+        <nav id="primary-navigation" aria-label="التنقل الرئيسي">
           <a href="../../index.html">الرئيسية</a>
           <a href="../index.html"> برامج العمرة </a
           ><a href="../../guides/index.html"> أدلة السفر </a
@@ -119,7 +120,7 @@
           </table>
           <p>— تعني أن هذا الخيار غير معروض.</p>
         </div>
-        <div class="split">
+        
           <section class="panel">
             <h2>يشمل العرض</h2>
             <ul>
@@ -130,15 +131,9 @@
               <li>السكن بالمدينة المنورة ومكة المكرمة</li>
             </ul>
           </section>
-          <section class="panel">
-            <h2>ما لا يشمله العرض</h2>
-            <p>يمكنك طلب التفاصيل من الوكالة.</p>
-          </section>
-        </div>
-        <section class="panel">
-          <h2>مسار الرحلة</h2>
-          <p>يمكنك طلب التفاصيل من الوكالة.</p>
-        </section>
+          
+        
+        
         <div class="actions">
           <a
             class="btn"
@@ -179,5 +174,6 @@
       </div>
     </aside>
     <script defer src="../../../js/consent.js"></script>
+  <script defer src="../../../js/menu.js"></script>
   </body>
 </html>

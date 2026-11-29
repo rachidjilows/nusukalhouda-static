@@ -57,7 +57,8 @@
         <a href="../../index.html" class="identity">
           <img src="../../../media/brand.webp" width="60" height="50" alt="Nusuk Alhouda" />
         </a>
-        <nav aria-label="Navigation principale">
+        <button class="menu-trigger" type="button" hidden aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
+        <nav id="primary-navigation" aria-label="Navigation principale">
           <a href="../../index.html">Accueil</a>
           <a href="../index.html"> Nos séjours </a
           ><a href="../../guides/index.html"> Carnets de voyage </a
@@ -119,7 +120,7 @@
           </table>
           <p>Le tiret indique une formule non proposée.</p>
         </div>
-        <div class="split">
+        
           <section class="panel">
             <h2>Prestations incluses</h2>
             <ul>
@@ -130,15 +131,9 @@
               <li>Hébergement à Médine et à La Mecque</li>
             </ul>
           </section>
-          <section class="panel">
-            <h2>Prestations non comprises</h2>
-            <p>Contactez l’agence pour obtenir ces précisions.</p>
-          </section>
-        </div>
-        <section class="panel">
-          <h2>Déroulement du séjour</h2>
-          <p>Contactez l’agence pour obtenir ces précisions.</p>
-        </section>
+          
+        
+        
         <div class="actions">
           <a
             class="btn"
@@ -180,5 +175,6 @@
       </div>
     </aside>
     <script defer src="../../../js/consent.js"></script>
+  <script defer src="../../../js/menu.js"></script>
   </body>
 </html>

@@ -38,7 +38,8 @@
         <a href="../index.html" class="identity">
           <img src="../../media/brand.webp" width="60" height="50" alt="Nusuk Alhouda" />
         </a>
-        <nav aria-label="Navigation principale">
+        <button class="menu-trigger" type="button" hidden aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
+        <nav id="primary-navigation" aria-label="Navigation principale">
           <a href="../index.html">Accueil</a>
           <a href="../offers/index.html"> Nos séjours </a
           ><a aria-current="page" href="index.html"> Carnets de voyage </a
@@ -97,6 +98,7 @@
       </div>
     </aside>
     <script defer src="../../js/consent.js"></script>
+  <script defer src="../../js/menu.js"></script>
   </body>
 </html>
 <script defer src="../../js/filter.js"></script>

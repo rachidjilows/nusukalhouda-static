@@ -40,15 +40,17 @@
       }
     </script>
     <link rel="stylesheet" href="../assets/site.css" />
+    <link rel="stylesheet" href="../assets/home.css">
   </head>
-  <body>
+  <body class="home-page">
     <a class="skip" href="#main"> Aller au contenu </a>
     <header>
       <div class="wrap bar">
         <a href="index.html" class="identity">
           <img src="../media/brand.webp" width="60" height="50" alt="Nusuk Alhouda" />
         </a>
-        <nav aria-label="Navigation principale">
+        <button class="menu-trigger" type="button" hidden aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
+        <nav id="primary-navigation" aria-label="Navigation principale">
           <a href="index.html" aria-current="page">Accueil</a>
           <a href="offers/index.html"> Nos séjours </a
           ><a href="guides/index.html"> Carnets de voyage </a
@@ -87,37 +89,42 @@
         </div>
       </section>
       <div class="wrap section">
-        <p class="kicker">Séjour à la une</p>
-        <article class="card" data-offer data-type="Omra" data-days="30">
-          <img
-            src="../media/pilgrimage.webp"
-            alt=""
-            loading="lazy"
-            width="420"
-            height="260"
-          />
-          <div class="pad">
-            <span class="kicker"> Omra · 30 jours </span>
-            <h2>
-              <a href="offers/omra-chaabane-ramadan-1448/index.html"
-                >Omra Chaabane – Ramadan</a
-              >
-            </h2>
-            <p>
-              Trois formules d’hébergement à La Mecque et à Médine pour Chaabane
-              et Ramadan 1448. Autres hôtels sur demande.
-            </p>
-            <div class="actions">
-              <strong class="price"> À partir de 16.500 MAD </strong>
-              <a
-                class="textlink"
-                href="offers/omra-chaabane-ramadan-1448/index.html"
-              >
-                Découvrir le séjour
-              </a>
-            </div>
-          </div>
-        </article>
+        <section class="home-programs" aria-labelledby="program-title">
+          <div class="collection-title"><h2 id="program-title">Nos programmes de Omra</h2><a class="textlink" href="offers/index.html">Filtrer par mois</a></div>
+          <div class="trip-grid"><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/rajab.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">Vol direct</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-rajab-1448/index.html">Omra de Rajab</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>26 déc. 2026 – 9 janv. 2027</strong><p>14 jours · arrivée à Médine</p></div></div>
+                <div class="trip-rate"><span>À partir de</span> <strong>12 500 MAD</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/chaabane.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">Vol direct</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-chaabane-1448/index.html">Omra de Chaabane</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>9 – 23 janvier 2027</strong><p>15 jours à La Mecque et à Médine</p></div></div>
+                <div class="trip-rate"><span>À partir de</span> <strong>14 500 MAD</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/chaabane-ramadan.webp" alt="" width="620" height="412" loading="lazy"></div>
+              <div class="trip-copy"><h3><a href="offers/omra-chaabane-ramadan-1448/index.html">Omra Chaabane et Ramadan</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>18 janv. – 17 févr. 2027</strong><p>30 jours · trois formules d’hébergement</p></div></div>
+                <div class="trip-rate"><span>À partir de</span> <strong>16 500 MAD</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/ramadan-direct.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">Vol direct</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-ramadan-direct-1448/index.html">Omra de Ramadan</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>Jusqu’au 20 Ramadan 1448</strong><p>12, 15 ou 20 jours · départ selon la durée</p></div></div>
+                <div class="trip-rate"><span>À partir de</span> <strong>17 000 MAD</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/ramadan-escale.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">Vol avec escale</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-ramadan-escale-1448/index.html">Long séjour de Ramadan</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>Ramadan 1448 · dates à confirmer</strong><p>50, 52 ou 54 jours</p></div></div>
+                <div class="trip-rate"><span>À partir de</span> <strong>20 900 MAD</strong></div>
+              </div></article><article class="trip-tile">
+              <div class="trip-photo"><img src="../media/home/chawwal.webp" alt="" width="620" height="412" loading="lazy"><span class="trip-badge">Vol direct</span></div>
+              <div class="trip-copy"><h3><a href="offers/omra-chawwal-1448/index.html">Omra de Chawwal</a></h3>
+                <div class="trip-timing"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v5m10-5v5M3 11h18"/></svg><div><strong>21 mars – 6 avril</strong><p>16 jours · année à confirmer</p></div></div>
+                <div class="trip-rate"><span>À partir de</span> <strong>13 500 MAD</strong></div>
+              </div></article></div></section>
+        <section class="home-inclusions" aria-labelledby="inclusions-title">
+          <h2 id="inclusions-title">Ce qui est inclus dans votre Omra</h2>
+          <div class="inclusions-grid"><article class="inclusion"><img src="../media/home/flight.webp" alt="" width="620" height="412" loading="lazy"><div><h3>Vols aller-retour</h3><p>Le billet aller-retour est compris. La fiche du séjour précise le type de vol, direct ou avec escale, lorsqu’il est annoncé.</p></div></article><article class="inclusion"><img src="../media/home/hotel.webp" alt="" width="620" height="412" loading="lazy"><div><h3>Hébergement dans les deux villes</h3><p>Les hôtels de La Mecque et de Médine figurent dans chaque offre. Le tarif dépend de l’hôtel et du nombre de personnes par chambre.</p></div></article><article class="inclusion"><img src="../media/home/visa.webp" alt="Passeport marocain" width="620" height="412" loading="lazy"><div><h3>Frais de visa</h3><p>Les frais du visa de Omra sont inclus dans le prix.</p></div></article><article class="inclusion"><img src="../media/home/guidance.webp" alt="" width="620" height="412" loading="lazy"><div><h3>Accompagnement religieux</h3><p>Un accompagnement religieux est prévu pendant la Omra.</p></div></article><article class="inclusion"><img src="../media/home/transfer.webp" alt="" width="620" height="412" loading="lazy"><div><h3>Transferts en Arabie saoudite</h3><p>Les déplacements prévus en Arabie saoudite sont compris, selon l’itinéraire de votre formule.</p></div></article><article class="inclusion"><img src="../media/home/visits.webp" alt="" width="620" height="412" loading="lazy"><div><h3>Visites sur place</h3><p>Des visites sont comprises pendant le séjour. L’agence confirme les lieux et le calendrier pour la formule choisie.</p></div></article></div></section>
         <div class="split section">
           <div>
             <h2>Pourquoi Nusuk Alhouda ?</h2>
@@ -164,6 +171,7 @@
       </div>
     </aside>
     <script defer src="../js/consent.js"></script>
+  <script defer src="../js/menu.js"></script>
   </body>
 </html>
 <script defer src="../js/filter.js"></script>
