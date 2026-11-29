@@ -949,3 +949,31 @@ header .bar {
   .bar .language-option { font-size:.79rem; padding-inline:.35rem; }
   .bar .language-option img { width:16px; height:11px; }
 }
+
+body > header { z-index: 20; }
+.skip:focus { z-index: 21; }
+.rate-wrap { margin-block: 1rem 2rem; }
+.rate-table { width: 100%; border-collapse: separate; border-spacing: 0; overflow: hidden; border: 1px solid #ced8ce; border-radius: 14px; background: white; }
+.rate-table caption { text-align: start; font-weight: 600; padding-block: 0 .65rem; }
+.rate-table th { background: #174735; color: white; font-size: .9rem; }
+.rate-table td,.rate-table th { padding: .9rem; text-align: start; }
+.rate-table td { vertical-align: top; border-bottom: 1px solid #dce4dc; }
+.rate-table tr:nth-child(even) td { background: #f3f6ef; }
+.rate-table .city { width: 24%; }
+.rate-table .amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rate-table tbody tr:last-child td { border-bottom: 0; }
+@media(max-width:760px) {
+  .rate-table { display: block; border: 0; border-radius: 0; background: transparent; }
+  .rate-table caption { display: block; }
+  .rate-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .rate-table tbody { display: grid; gap: .9rem; }
+  .rate-table tbody tr { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); border: 1px solid #ccd8cc; border-radius: 12px; overflow: hidden; background: white; }
+  .rate-table tbody td,.rate-table tbody tr:nth-child(even) td { background: transparent; padding: .65rem .4rem; border: 0; }
+  .rate-table tbody td.city { width: auto; grid-column: span 2; padding: .8rem; background: #e9f0e5; }
+  .rate-table td::before { content: attr(data-label); display: block; margin-bottom: .25rem; color: #435c4d; font-size: .77rem; font-weight: 700; }
+  .rate-table .amount { text-align: center; font-size: .9rem; }
+}
+
+.included-services { list-style: none; padding-inline-start: 0; display: grid; gap: .65rem; }
+.included-services li { display: flex; align-items: center; gap: .8rem; }
+.included-services svg { box-sizing: content-box; flex: none; width: 1.4rem; height: 1.4rem; padding: .45rem; border-radius: 50%; background: #eef3eb; color: #174735; }
