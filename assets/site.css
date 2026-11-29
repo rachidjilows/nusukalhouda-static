@@ -891,3 +891,22 @@ details {
 .language-option[aria-current] { background: var(--ink); color: white; }
 a.language-option:hover { background: #e4eae2; text-decoration: underline; }
 @media (pointer: coarse) { .language-option { min-height: 44px; } }
+
+.offer-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem;
+}
+.footer-social a {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--ink);
+  border: 1px solid #a9baaa;
+  border-radius: 50%;
+}
+.footer-social a:hover, .footer-social a:focus-visible {
+  background: var(--ink);
+  color: white;
+}

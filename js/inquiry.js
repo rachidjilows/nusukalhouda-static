@@ -22,7 +22,7 @@ if (form) {
       ? "أرسل المسودة من تطبيق البريد. إذا لم يفتح، تواصل مع الوكالة عبر واتساب."
       : "Envoyez le brouillon depuis votre messagerie. Si elle ne s’ouvre pas, contactez l’agence sur WhatsApp.";
     location.href =
-      "mailto:nusukalhouda@outlook.com?subject=" +
+      "mailto:nusukalhouda@gmail.com?subject=" +
       encodeURIComponent(subject) +
       "&body=" +
       encodeURIComponent(body);
